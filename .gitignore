@@ -29,3 +29,21 @@ build/
 
 # PM2
 .pm2/
+
+# Keypairs and secrets
+*.key
+*.keypair
+*.pem
+id.json
+keypair.json
+
+# Test and development files
+src/tools/test*.ts
+src/tools/simulateTransactions.ts
+src/main-mean-reversion-sim.ts
+
+# Lock files (keep package-lock.json but ignore yarn.lock if using npm)
+yarn.lock
+
+# Ecosystem config (PM2 - optional for deployment)
+ecosystem.config.js
